@@ -1,7 +1,7 @@
 # OLAS: Optimal Labeler Assignment and Sampling
 
 Code for the paper "Active Learning with Imperfect Labels: Optimal Labeler
-Assignment and Sample Selection" (submitted to INFORMS Journal on Data
+Assignment and Sample Selection" (Published in INFORMS Journal on Data
 Science, manuscript IJDS-2025-0105).
 
 OLAS is an active learning framework that jointly decides which sample to
